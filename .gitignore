@@ -1,0 +1,7 @@
+# Local LeetCode sync script and credentials
+/leetcode_sync.py
+/.env
+/.env.*
+/.leetcode-queue/
+__pycache__/
+*.pyc
